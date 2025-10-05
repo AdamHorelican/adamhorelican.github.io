@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic page setup -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Adam Horeličan</title>
+
+    <!-- Importing font from Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Your CSS styles -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Browser tab icon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+
+<body>
+    <!-- Navigation bar at the top -->
+    <nav class="navbar">
+        <a href="index.html" id="logo">Adam Horeličan</a>
+
+        <!-- Links to other pages -->
+        <ul class="nav-links">
+            <li><a href="cv.html">CV</a></li>
+        </ul>
+
+        <!-- GitHub and email links -->
+        <ul class="social-links">
+            <li>
+                <a href="https://github.com/AdamHorelican" target="_blank">
+                    <i class="fa-brands fa-github"></i>GitHub
+                </a>
+            </li>
+            <li>
+                <a href="mailto:horelicanadam@gmail.com" id="email">
+                    <i class="fa-solid fa-envelope"></i>Email
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Header for the portfolio section -->
+    <header class="portfolio-header">
+        <h1>Recent IT Projects</h1>
+    </header>
+
+    <!-- Main section showing your projects -->
+    <section class="projects">
+
+        <!-- Each project is inside a box -->
+        <div class="box">
+            <img src="images/py.jpg" alt="Face Recognition Project">
+            <h2>Face Recognition Door Lock</h2>
+            <p>Door model with face recognition and Telegram integration for remote unlocking.</p>
+        </div>
+
+        <div class="box">
+            <img src="images/django.jpg" alt="Django Project">
+            <h2>Django – Project Topic Selection</h2>
+            <p>Web app in Django for managing students, teachers, and project topics.</p>
+        </div>
+
+        <div class="box">
+            <img src="images/dedinka.jpg" alt="Village Game Project">
+            <h2>Village – C++ Console Game</h2>
+            <p>Console RPG where the player completes quests, earns money, and buys items.</p>
+        </div>
+
+        <div class="box">
+            <img src="images/parking.jpg" alt="Parking Project">
+            <h2>Smart Parking</h2>
+            <p>License plate recognition system that opens or denies access automatically.</p>
+        </div>
+
+        <div class="box">
+            <img src="images/tetris.jpg" alt="Tetris Project">
+            <h2>Tetris in Python</h2>
+            <p>Classic Tetris game coded in Python with scoring and basic mechanics.</p>
+        </div>
+
+        <div class="box">
+            <img src="images/inventarizacia.jpg" alt="Inventory Project">
+            <h2>School Asset Inventory</h2>
+            <p>C# app for tracking school property with a simple and clear interface.</p>
+        </div>
+    </section>
+
+    <!-- Footer with navigation links -->
+    <footer class="footer">
+        <p>&copy; 2025 Adam Horeličan</p>
+        <div class="footer-links">
+            <a href="index.html">About Me</a>
+            <a href="cv.html">CV</a>
+        </div>
+    </footer>
+</body>
+</html>

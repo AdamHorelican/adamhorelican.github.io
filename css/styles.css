@@ -1,0 +1,301 @@
+:root {
+  --background-color: #ffffff;
+  --text-color: #1a1a1a;
+  --link-color: #2563eb; 
+}
+
+html { scroll-behavior: smooth; }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* include padding + border in width/height */
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+h1, h2, h3 { font-weight: 600; }
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 3rem; 
+}
+
+#logo { font-size: 30px; }
+
+.nav-links, .social-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.navbar a:hover,
+#email:hover { color: var(--link-color); }
+
+#email {
+  color: var(--background-color);
+  background-color: var(--text-color);
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+
+/* ================= ABOUT ME ================= */
+.profileSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 5vw, 6rem); gap: clamp(1rem, 5vw, 6rem); /* min = 1rem, preferred = 5% of viewport width, max = 6rem */
+  margin-top: 60px;
+  padding: 3rem;
+  text-align: center;
+}
+
+.text {
+  max-width: 650px;
+  width: 100%;
+}
+
+.text p { font-size: 24px; }
+
+.text1 { padding-bottom: 1rem; }
+.text2 { padding-top: 1rem; }
+
+.photo img {
+  border-radius: 50%;
+  width: clamp(200px, 30vw, 400px); /* clamp(min, preferred, max) */
+  height: auto;
+  border: 3px solid var(--link-color);
+}
+
+/* ================= MOTTO ================= */
+.motto {
+  text-align: center;
+  margin: 80px 0;
+  font-style: italic;
+}
+
+.motto blockquote {
+  font-size: 48px;
+  border-left: 4px solid var(--text-color);
+  padding-left: 1rem;
+  display: inline-block;
+}
+
+/* ================= CV ================= */
+.cv-header, .portfolio-header { text-align: center; }
+
+.cv-header h1, .portfolio-header h1, .text h1 {
+  border-bottom: 3px solid var(--link-color);
+  display: inline-block;
+  margin: 1rem 0;
+  font-size: 45px;
+}
+
+.cv-profile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  margin: 0.5rem;
+}
+
+.cv-info h2 {
+  font-size: 30px;
+  padding-bottom: 5px;
+  color: var(--link-color);
+}
+
+.cv-info p {
+  padding: 3px;
+  font-size: 16px;
+}
+
+.cv-photo img {
+  width: 180px;                   
+  height: 180px;                
+  border-radius: 50%;                         
+  border: 3px solid var(--link-color); 
+}
+
+/* CV content layout */
+.grid-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  max-width: 1050px;
+  margin: 1rem auto;
+  padding: 0 2rem;
+}
+
+.grid-main h2 { margin-top: 1rem; }
+
+.cv-left section,
+.cv-right section {
+  border-bottom: 1px solid var(--text-color);
+}
+
+.cv-left ul,
+.cv-right ul {
+  list-style: none;
+  padding-top: 7px;
+}
+
+.cv-left li,
+.cv-right li {
+  font-size: 15px;
+  margin-bottom: 0.7rem;
+}
+
+.cv-left strong,
+.cv-right strong {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--link-color);
+}
+
+/* ================= PORTFOLIO ================= */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  gap: 3%;
+  padding: 2% 4% 5%;
+  row-gap: 2rem;
+}
+
+.box {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  padding: 1rem;
+  background: #fff;
+  box-shadow: 0 2px 6px var(--link-color); /* offset-x | offset-y | blur-radius | color */
+  border-radius: 7px;
+}
+
+.box img {
+  width: 100%;
+  aspect-ratio: 2 / 1; /* width : height ratio */
+  object-fit: cover;   /* crop/scale image to fit */
+  padding: 6px;
+}
+
+.box h2 {
+  font-size: 20px;
+  padding-bottom: 5px;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 3rem;
+  background-color: var(--text-color);
+  color: var(--background-color);
+  margin-top: auto;
+}
+
+.footer a {
+  color: var(--background-color);
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-weight: 600;
+}
+
+.footer a:hover { color: var(--link-color); }
+
+/* ================= MEDIA QUERIES ================= */
+@media (max-width: 1024px) {
+  .navbar a { font-size: 20px; }
+  #logo { font-size: 24px; }
+  .nav-links, .social-links { gap: 1rem; }
+  .navbar { padding: 2rem 1.5rem; }
+
+  .profileSection {
+    flex-direction: column;
+    margin-top: 15px;
+    gap: 2rem;
+    padding: 1rem 2rem;
+  }
+
+  .photo img { width: 320px; }
+  .motto blockquote { font-size: 32px; }
+
+  .projects { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .navbar a { font-size: 15px; }
+  #logo { font-size: 20px; }
+  .social-links { display: none; }
+  .navbar { padding: 2rem 1rem; }
+
+  .photo img { width: 260px; }
+  h1 { font-size: 36px; }
+  .text p { font-size: 16px; }
+  .text { max-width: 100%; }
+
+  .grid-main {
+    margin: 1rem;
+    grid-template-columns: 1fr;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .cv-header h1 { font-size: 38px; }
+  .motto blockquote { border-left: none; font-size: 24px; }
+  .footer { font-size: 12px; }
+  .portfolio-header h1 { font-size: 38px; }
+  .projects { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 375px) {
+  .navbar {
+    flex-direction: column; 
+    padding: 10px;
+    gap: 5px;
+    border-bottom: 1px solid var(--text-color);
+  }
+
+  .navbar a { font-size: 12px; }
+  #logo { font-size: 20px; }
+
+  .profileSection { margin-top: 0; }
+  .photo img { width: 180px; }
+ .text h1 { font-size: 30px; }
+.text1 h2, .text2 h2{
+  font-size: 20px;
+}
+  .text { width: 320px; }
+  .text p { font-size: 12px; }
+  .motto { margin-top: 20px; }
+  .motto blockquote { font-size: 17px; }
+
+  .cv-header h1 { font-size: 32px; }
+  .cv-info h2 { font-size: 25px; }
+
+  .portfolio-header h1 {
+    font-size: 28px;
+    border-bottom: none;
+  }
+}

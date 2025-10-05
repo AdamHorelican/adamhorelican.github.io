@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Basic setup for the page -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV | Adam Horeličan</title>
+
+  <!-- Importing fonts from Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Your main stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Small browser tab icon -->
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+
+<body>
+  <!-- Top navigation bar -->
+  <nav class="navbar">
+    <a href="index.html" id="logo">Adam Horeličan</a>
+
+    <!-- Link to portfolio page -->
+    <ul class="nav-links">
+      <li><a href="portfolio.html">Portfolio</a></li>
+    </ul>
+
+    <!-- GitHub and email links -->
+    <ul class="social-links">
+      <li><a href="https://github.com/AdamHorelican" target="_blank">
+        <i class="fa-brands fa-github"></i>GitHub</a></li>
+      <li><a href="mailto:horelicanadam@gmail.com" id="email">
+        <i class="fa-solid fa-envelope"></i>Email</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page header -->
+  <header class="cv-header">
+    <h1>Curriculum Vitae</h1>
+  </header>
+
+  <!-- Basic profile section with photo and contact info -->
+  <section class="cv-profile">
+    <div class="cv-photo">
+      <img src="images/profile.jpg" alt="Adam Horeličan">
+    </div>
+    <div class="cv-info">
+      <h2>Adam Horeličan</h2>
+      <p><i class="fa-solid fa-location-dot"></i> Horsens, Denmark</p>
+      <p><i class="fa-solid fa-envelope"></i> horelicanadam@gmail.com</p>
+      <p><i class="fa-solid fa-phone"></i> +45 71 47 23 13</p>
+    </div>
+  </section>
+
+  <!-- Main layout split into left and right columns -->
+  <main class="grid-main">
+    <!-- Left column: skills, languages, certificates -->
+    <aside class="cv-left">
+      <section class="cv-skills">
+        <h2><i class="fa-solid fa-code"></i> Skills</h2>
+        <ul>
+          <li><strong>IoT:</strong> Arduino, ESP, Raspberry Pi</li>
+          <li><strong>Web:</strong> HTML, CSS, PHP, Django</li>
+          <li>Java, C#, Python, C++</li>
+          <li>3D Modeling, Photoshop</li>
+        </ul>
+      </section>
+
+      <section class="cv-languages">
+        <h2><i class="fa-solid fa-language"></i> Languages</h2>
+        <ul>
+          <li><strong>Slovak</strong> — Native</li>
+          <li><strong>English</strong> — B2 (working towards C1)</li>
+        </ul>
+      </section>
+
+      <section class="cv-certificates">
+        <h2><i class="fa-solid fa-certificate"></i> Certificates</h2>
+        <ul>
+          <li><strong>Mathematics & IT Competition (iBobor)</strong> — 94.12 percentile (2024/25)</li>
+          <li><strong>Erasmus+ Training Course</strong> — Lithuania, 2024</li>
+        </ul>
+      </section>
+    </aside>
+
+    <!-- Right column: education, work, volunteer experience -->
+    <section class="cv-right">
+      <!-- Education section -->
+      <section class="cv-education">
+        <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+        <ul>
+          <li>
+            <div class="school">
+              <strong><span class="year">2025 – present</span> VIA University College</strong>,
+              Horsens — Software Engineering
+            </div>
+          </li>
+          <li>
+            <div class="school">
+              <strong><span class="year">2021 – 2025</span> SPSIT KNM</strong>, Slovakia — Programming and IT
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Work experience section -->
+      <section>
+        <h2><i class="fa-solid fa-briefcase"></i> Work Experience</h2>
+        <ul>
+          <li><strong><span class="year">2025</span> Rema 1000</strong>, Horsens, Denmark — Part-time (Summer)</li>
+          <li><strong><span class="year">2024</span> HM Trend</strong>, Slovakia — Part-time (July)</li>
+          <li><strong><span class="year">2023</span> Dom KS</strong>, Slovakia — Part-time (June–July)</li>
+        </ul>
+      </section>
+
+      <!-- Volunteer work section -->
+      <section class="cv-volunteer">
+        <h2><i class="fa-solid fa-handshake"></i> Volunteer Work</h2>
+        <ul>
+          <li>
+            <div class="school">
+              <strong><span class="year">2024</span> Erasmus+ Training Course</strong>,
+              Human Rights Education — Lithuania (Nov)
+            </div>
+          </li>
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <!-- Footer with navigation links -->
+  <footer class="footer">
+    <p>&copy; 2025 Adam Horeličan</p>
+    <div class="footer-links">
+      <a href="portfolio.html">Portfolio</a>
+      <a href="index.html">Main</a>
+    </div>
+  </footer>
+
+</body>
+</html>
